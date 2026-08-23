@@ -1,0 +1,8 @@
+.credentials.yaml
+*.log
+.DS_Store
+node_modules/
+storages/
+cache/
+.dsh-market/
+diff-review-state.json

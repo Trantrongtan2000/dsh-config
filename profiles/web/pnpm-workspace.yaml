@@ -1,0 +1,19 @@
+packages:
+  - .
+
+nodeLinker: hoisted
+autoInstallPeers: false
+minimumReleaseAgeExclude:
+  - '@jiyr0119/dsh-workspace-explorer@0.5.1'
+  - dsh-vision-router@1.7.7
+allowBuilds:
+  "@deepseek-ai/dsh-subprocess-local": true
+  node-pty: true
+  protobufjs: true
+  koffi: true
+  "@google/genai": true
+  sharp: true
+  tesseract.js: true
+  "@0xsline/dsh-spotlight@https://codeload.github.com/0xsline/dsh-spotlight/tar.gz/dd7ef5ed160aa1a624559de16eafd4ea9406d7ed": true
+overrides:
+  dsh-tri-layer: link:../../../Downloads/Các môn học kỳ 3/dsh-tri-layer

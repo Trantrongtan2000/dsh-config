@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "context-mode": {
+      "command": "context-mode"
+    },
+    "llm-checker": {
+      "command": "llm-checker-mcp"
+    },
+    "context7": {
+      "command": "context7-mcp"
+    }
+  }
+}
