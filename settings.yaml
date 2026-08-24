@@ -1,1254 +1,665 @@
-agent-default-model:
-  model: "ow"
-  provider: ocx
-agent-presets:
-  default: standard
-llm-deepseek:
-  apiKeyEnv: DEEPSEEK_API_KEY
-  baseURL: http://localhost:20128/v1
-  models:
-    - contextWindow: 65536
-      id: deepseek-chat
-      maxTokens: 8192
-      name: DeepSeek-V3 (Chat)
-    - contextWindow: 65536
-      id: deepseek-reasoner
-      maxTokens: 8192
-      name: DeepSeek-R1 (Reasoner)
-llm-pi-ai:
-  providers:
-    ninerouter:
-      api: openai-completions
-      apiKeyEnv: NINEROUTER_API_KEY
-      baseURL: http://localhost:20128/v1
-      displayName: 9Router
-      models:
-        - id: pdf
-          name: pdf
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: gemma
-          name: gemma
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: mini
-          name: mini
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: ollama
-          name: ollama
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: jan
-          name: jan
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: gem
-          name: gem
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: g25p
-          name: g25p
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: 9rou
-          name: 9rou
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: opfree
-          name: opfree
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: gogogo
-          name: gogogo
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: ollama-local
-          name: ollama-local
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: nim1
-          name: nim1
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: mi3
-          name: mi3
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: nim
-          name: nim
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: go1
-          name: go1
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kilonek1
-          name: kilonek1
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kl3
-          name: kl3
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: orfree
-          name: orfree
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kilonek2
-          name: kilonek2
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: grok1
-          name: grok1
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: grok
-          name: grok
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kilonek
-          name: kilonek
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: olla
-          name: olla
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: deepnek
-          name: deepnek
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: vision
-          name: vision
-          input:
-            - text
-            - image
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: vision-flash
-          name: vision-flash
-          input:
-            - text
-            - image
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: vision-pro
-          name: vision-pro
-          input:
-            - text
-            - image
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kc/anthropic/claude-sonnet-4-20250514
-          name: kc/anthropic/claude-sonnet-4-20250514
-          input:
-            - text
-            - image
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kc/anthropic/claude-opus-4-20250514
-          name: kc/anthropic/claude-opus-4-20250514
-          input:
-            - text
-            - image
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kc/google/gemini-2.5-pro
-          name: kc/google/gemini-2.5-pro
-          input:
-            - text
-            - image
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kc/google/gemini-2.5-flash
-          name: kc/google/gemini-2.5-flash
-          input:
-            - text
-            - image
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kc/openai/gpt-4.1
-          name: kc/openai/gpt-4.1
-          input:
-            - text
-            - image
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kc/openai/o3
-          name: kc/openai/o3
-          input:
-            - text
-            - image
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kc/deepseek/deepseek-chat
-          name: kc/deepseek/deepseek-chat
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kc/deepseek/deepseek-reasoner
-          name: kc/deepseek/deepseek-reasoner
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kc/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
-          name: kc/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kc/nvidia/nemotron-3-super-120b-a12b:free
-          name: kc/nvidia/nemotron-3-super-120b-a12b:free
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kc/poolside/laguna-xs-2.1:free
-          name: kc/poolside/laguna-xs-2.1:free
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kc/tencent/hy3:free
-          name: kc/tencent/hy3:free
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: kc/nvidia/nemotron-3-ultra-550b-a55b:free
-          name: kc/nvidia/nemotron-3-ultra-550b-a55b:free
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-        - id: ow
-          name: ow
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-    ocx:
-      api: openai-completions
-      apiKeyEnv: OCX_API_KEY
-      baseURL: http://127.0.0.1:10100/v1
-      displayName: "ocx "
-      models:
-        - id: kilo/kilo-auto/free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: kilo/openrouter/free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: opencode-free/big-pickle
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: openrouter/poolside/laguna-xs-2.1:free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: cerebras/gemma-4-31b
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: cerebras/gpt-oss-120b
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: cerebras/zai-glm-4.7
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: cloudflare-workers-ai/@cf/deepseek-ai/deepseek-r1-distill-qwen-32b
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: cloudflare-workers-ai/@cf/meta/llama-3.3-70b-instruct-fp8-fast
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: cloudflare-workers-ai/@cf/mistralai/mistral-small-3.1-24b-instruct
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: cloudflare-workers-ai/@cf/qwen/qwq-32b
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: cerebras-all
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: cf
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: groq-all
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: nv-all
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: combo/poolnek
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: gemini/gemini-2.0-flash
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: gemini/gemini-2.5-flash
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: gemini/gemini-2.5-pro
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: gemini/gemini-flash-latest
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: groq/allam-2-7b
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: groq/groq/compound
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: groq/groq/compound-mini
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: groq/llama-3.1-8b-instant
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: groq/llama-3.3-70b-versatile
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: groq/openai/gpt-oss-120b
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: groq/openai/gpt-oss-20b
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: groq/openai/gpt-oss-safeguard-20b
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: groq/qwen/qwen3.6-27b
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: kilo/cohere/north-mini-code:free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: kilo/inclusionai/ling-3.0-flash:free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: kilo/kilo-auto/small
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: kilo/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: kilo/nvidia/nemotron-3-super-120b-a12b:free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: kilo/nvidia/nemotron-3-ultra-550b-a55b:free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: kilo/nvidia/nemotron-3.5-content-safety:free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: kilo/poolside/laguna-s-2.1:free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: kilo/poolside/laguna-xs-2.1:free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: kilo/stepfun/step-3.7-flash:free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: kilo/tencent/hy3:free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: mistral/codestral-latest
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: mistral/mistral-large-latest
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: mistral/mistral-medium-latest
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: mistral/mistral-small-latest
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: nvidia/nvidia/nemotron-3-nano-30b-a3b
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: nvidia/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: nvidia/nvidia/nemotron-3-ultra-550b-a55b
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: nvidia/nvidia/nemotron-mini-4b-instruct
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: nvidia/nvidia/nemotron-nano-12b-v2-vl
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: nvidia/nvidia/nvidia-nemotron-nano-9b-v2
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: opencode-free/deepseek-v4-flash-free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: opencode-free/hy3-free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: opencode-free/laguna-s-2.1-free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: opencode-free/mimo-v2.5-free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: opencode-free/nemotron-3-ultra-free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: opencode-free/nemotron-3.5-lightning-free
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: poolside/poolside/laguna-s-2.1
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: poolside/poolside/laguna-xs-2.1
-          input: []
-          reasoningEfforts:
-            high: high
-            low: low
-            max: max
-            medium: medium
-            off: null
-          compat:
-            supportsReasoningEffort: true
-        - id: ow
-          input: []
-          reasoningEfforts:
-            off: null
-            low: low
-            medium: medium
-            high: high
-            max: max
-          compat:
-            supportsReasoningEffort: true
-    ollama:
-      api: openai-completions
-      apiKeyEnv: OLLAMA_API_KEY
-      baseURL: http://127.0.0.1:11434/v1
-      displayName: Ollama
-      models:
-        - id: ornith-1.5:64k
-          name: ornith-1.5:64k
-          contextWindow: 65536
-          maxTokens: 8192
-          input:
-            - text
-            - image
-          compat:
-            supportsReasoningEffort: true
-          reasoningEfforts:
-            'off': null
-            low: low
-            medium: medium
-            high: high
-            max: max
-        - id: ornith-1.5:256k
-          name: ornith-1.5:256k
-          contextWindow: 262144
-          maxTokens: 8192
-          input:
-            - text
-            - image
-          compat:
-            supportsReasoningEffort: true
-          reasoningEfforts:
-            'off': null
-            low: low
-            medium: medium
-            high: high
-            max: max
-        - id: ornith:256k
-          name: ornith:256k
-          contextWindow: 262144
-          maxTokens: 8192
-          input: []
-          compat:
-            supportsReasoningEffort: true
-          reasoningEfforts:
-            'off': null
-            low: low
-            medium: medium
-            high: high
-            max: max
-        - id: ornith:64k
-          name: ornith:64k
-          contextWindow: 65536
-          maxTokens: 8192
-          input: []
-          compat:
-            supportsReasoningEffort: true
-          reasoningEfforts:
-            'off': null
-            low: low
-            medium: medium
-            high: high
-            max: max
-        - id: deepseek-r1:32k
-          name: deepseek-r1:32k
-          contextWindow: 32768
-          maxTokens: 8192
-          input: []
-          compat:
-            supportsReasoningEffort: true
-          reasoningEfforts:
-            'off': null
-            low: low
-            medium: medium
-            high: high
-            max: max
-        - id: qwen2.5-coder:32k
-          name: qwen2.5-coder:32k
-          contextWindow: 32768
-          maxTokens: 8192
-          input: []
-          compat:
-            supportsReasoningEffort: true
-          reasoningEfforts:
-            'off': null
-            low: low
-            medium: medium
-            high: high
-            max: max
-        - id: qwen3.5:32k
-          name: qwen3.5:32k
-          contextWindow: 32768
-          maxTokens: 8192
-          input:
-            - text
-            - image
-          compat:
-            supportsReasoningEffort: true
-          reasoningEfforts:
-            'off': null
-            low: low
-            medium: medium
-            high: high
-            max: max
-        - id: north-mini-code-1.0:latest
-          name: north-mini-code-1.0:latest
-          contextWindow: 500000
-          maxTokens: 8192
-          input: []
-          compat:
-            supportsReasoningEffort: true
-          reasoningEfforts:
-            'off': null
-            low: low
-            medium: medium
-            high: high
-            max: max
-        - id: fredrezones55/chandra-ocr-2:patch
-          name: fredrezones55/chandra-ocr-2:patch
-          contextWindow: 262144
-          maxTokens: 8192
-          input: []
-          compat:
-            supportsReasoningEffort: true
-          reasoningEfforts:
-            'off': null
-            low: low
-            medium: medium
-            high: high
-            max: max
-        - id: gemma4:latest
-          name: gemma4:latest
-          contextWindow: 32768
-          maxTokens: 8192
-          input: []
-          compat:
-            supportsReasoningEffort: true
-          reasoningEfforts:
-            'off': null
-            low: low
-            medium: medium
-            high: high
-            max: max
-locale:
-  language: en
-permission:
-  defaultPreset: danger-full-access
 ui-onboarding:
   welcomeNoticeVersion: 2026-08-13.1
+llm-pi-ai:
+  providers:
+    google:
+      apiKeyEnv: GOOGLE_API_KEY
+    poolside:
+      apiKeyEnv: POOLSIDE_API_KEY
+      api: openai-completions
+      baseURL: https://inference.poolside.ai/v1
+      models:
+        - id: poolside/laguna-xs-2.1
+          name: Laguna XS 2.1
+          contextWindow: 262144
+        - id: poolside/laguna-s-2.1
+          name: Laguna S 2.1
+          contextWindow: 262144
+    ninerou:
+      apiKeyEnv: NINEROU_API_KEY
+      api: openai-completions
+      baseURL: http://localhost:20128/v1
+      models:
+        - id: deepnek
+          name: deepnek
+        - id: ow
+          name: ow
+    opencodex:
+      displayName: OpenCodex
+      api: openai-responses
+      baseURL: "http://127.0.0.1:10100/v1"
+      headers:
+        Authorization: "Bearer ocx_data_dsh"
+      models:
+        - id: cf
+          name: cloudflare-rr (combo)
+          contextWindow: 32000
+          input:
+            - text
+        - id: cloudflare-workers-ai/@cf-deepseek-ai-deepseek-r1-distill-qwen-32b
+          name: "@cf/deepseek-ai/deepseek-r1-distill-qwen-32b (cloudflare-workers-ai)"
+          contextWindow: 128000
+          input:
+            - text
+        - id: cloudflare-workers-ai/@cf-meta-llama-3.3-70b-instruct-fp8-fast
+          name: "@cf/meta/llama-3.3-70b-instruct-fp8-fast (cloudflare-workers-ai)"
+          contextWindow: 128000
+          input:
+            - text
+        - id: cloudflare-workers-ai/@cf-mistralai-mistral-small-3.1-24b-instruct
+          name: "@cf/mistralai/mistral-small-3.1-24b-instruct (cloudflare-workers-ai)"
+          contextWindow: 32000
+          input:
+            - text
+        - id: cloudflare-workers-ai/@cf-qwen-qwq-32b
+          name: "@cf/qwen/qwq-32b (cloudflare-workers-ai)"
+          contextWindow: 128000
+          input:
+            - text
+        - id: coder
+          name: nv-coder (combo)
+          contextWindow: 128000
+          input:
+            - text
+        - id: combo/poolnek
+          name: poolnek (combo)
+          contextWindow: 262144
+          input:
+            - text
+        - id: fast
+          name: fast-fail (combo)
+          contextWindow: 128000
+          input:
+            - text
+        - id: free
+          name: free-rr (combo)
+          contextWindow: 128000
+          input:
+            - text
+          reasoningEfforts:
+            high: high
+            xhigh: xhigh
+            max: max
+        - id: google/gemini-3.1-pro-preview
+          name: gemini-3.1-pro-preview (google)
+          input:
+            - text
+          reasoningEfforts:
+            low: low
+            medium: medium
+            high: high
+        - id: google/gemini-3.5-flash
+          name: gemini-3.5-flash (google)
+          contextWindow: 1000000
+          input:
+            - text
+          reasoningEfforts:
+            low: low
+            medium: medium
+            high: high
+        - id: google/gemini-3.5-flash-lite
+          name: gemini-3.5-flash-lite (google)
+          contextWindow: 1048576
+          input:
+            - text
+            - image
+        - id: google/gemini-3.6-flash
+          name: gemini-3.6-flash (google)
+          contextWindow: 1048576
+          input:
+            - text
+            - image
+          reasoningEfforts:
+            low: low
+            medium: medium
+            high: high
+        - id: gpt-5.3-codex-spark
+          name: gpt-5.3-codex-spark (native)
+          contextWindow: 100000
+          input:
+            - text
+            - image
+          reasoningEfforts:
+            low: low
+            medium: medium
+            high: high
+            xhigh: xhigh
+        - id: gpt-5.4
+          name: gpt-5.4 (native)
+          contextWindow: 1000000
+          input:
+            - text
+            - image
+          reasoningEfforts:
+            low: low
+            medium: medium
+            high: high
+            xhigh: xhigh
+        - id: gpt-5.4-mini
+          name: gpt-5.4-mini (native)
+          contextWindow: 200000
+          input:
+            - text
+            - image
+          reasoningEfforts:
+            low: low
+            medium: medium
+            high: high
+            xhigh: xhigh
+        - id: gpt-5.5
+          name: gpt-5.5 (native)
+          contextWindow: 200000
+          input:
+            - text
+            - image
+          reasoningEfforts:
+            low: low
+            medium: medium
+            high: high
+            xhigh: xhigh
+        - id: gpt-5.6-luna
+          name: gpt-5.6-luna (native)
+          contextWindow: 200000
+          input:
+            - text
+            - image
+          reasoningEfforts:
+            low: low
+            medium: medium
+            high: high
+            xhigh: xhigh
+            max: max
+        - id: gpt-5.6-sol
+          name: gpt-5.6-sol (native)
+          contextWindow: 200000
+          input:
+            - text
+            - image
+          reasoningEfforts:
+            low: low
+            medium: medium
+            high: high
+            xhigh: xhigh
+            max: max
+        - id: gpt-5.6-terra
+          name: gpt-5.6-terra (native)
+          contextWindow: 200000
+          input:
+            - text
+            - image
+          reasoningEfforts:
+            low: low
+            medium: medium
+            high: high
+            xhigh: xhigh
+            max: max
+        - id: gpt-daybreak-blue-latest
+          name: gpt-daybreak-blue-latest (native)
+          contextWindow: 272000
+          input:
+            - text
+            - image
+          reasoningEfforts:
+            low: low
+            medium: medium
+            high: high
+            xhigh: xhigh
+            max: max
+        - id: groq/allam-2-7b
+          name: allam-2-7b (groq)
+          contextWindow: 4096
+          input:
+            - text
+        - id: groq/canopylabs-orpheus-arabic-saudi
+          name: canopylabs/orpheus-arabic-saudi (groq)
+          contextWindow: 4000
+          input:
+            - text
+        - id: groq/canopylabs-orpheus-v1-english
+          name: canopylabs/orpheus-v1-english (groq)
+          contextWindow: 4000
+          input:
+            - text
+        - id: groq/groq-compound
+          name: groq/compound (groq)
+          contextWindow: 131072
+          input:
+            - text
+        - id: groq/groq-compound-mini
+          name: groq/compound-mini (groq)
+          contextWindow: 131072
+          input:
+            - text
+        - id: groq/meta-llama-llama-prompt-guard-2-22m
+          name: meta-llama/llama-prompt-guard-2-22m (groq)
+          contextWindow: 512
+          input:
+            - text
+        - id: groq/meta-llama-llama-prompt-guard-2-86m
+          name: meta-llama/llama-prompt-guard-2-86m (groq)
+          contextWindow: 512
+          input:
+            - text
+        - id: groq/openai-gpt-oss-120b
+          name: openai/gpt-oss-120b (groq)
+          contextWindow: 131072
+          input:
+            - text
+        - id: groq/openai-gpt-oss-20b
+          name: openai/gpt-oss-20b (groq)
+          contextWindow: 131072
+          input:
+            - text
+        - id: groq/openai-gpt-oss-safeguard-20b
+          name: openai/gpt-oss-safeguard-20b (groq)
+          contextWindow: 131072
+          input:
+            - text
+        - id: groq/qwen-qwen3.6-27b
+          name: qwen/qwen3.6-27b (groq)
+          contextWindow: 131072
+          input:
+            - text
+            - image
+        - id: kilo/bytedance-seed-seed-2-1-turbo
+          name: bytedance-seed/seed-2-1-turbo (kilo)
+          contextWindow: 262144
+          input:
+            - text
+            - image
+        - id: kilo/bytedance-seed-seed-2.0-code
+          name: bytedance-seed/seed-2.0-code (kilo)
+          contextWindow: 262144
+          input:
+            - text
+            - image
+        - id: kilo/cohere-north-mini-code:free
+          name: cohere/north-mini-code:free (kilo)
+          contextWindow: 256000
+          input:
+            - text
+        - id: kilo/deepseek-deepseek-v4-pro-0813
+          name: deepseek/deepseek-v4-pro-0813 (kilo)
+          contextWindow: 1048576
+          input:
+            - text
+        - id: kilo/dots-studio-dots-3-note-preview:free
+          name: dots-studio/dots-3-note-preview:free (kilo)
+          contextWindow: 512000
+          input:
+            - text
+            - image
+        - id: kilo/google-gemini-3.7-flash
+          name: google/gemini-3.7-flash (kilo)
+          contextWindow: 1048576
+          input:
+            - text
+            - image
+        - id: kilo/inclusionai-ling-3.0-flash
+          name: inclusionai/ling-3.0-flash (kilo)
+          contextWindow: 262144
+          input:
+            - text
+        - id: kilo/kilo-auto-free
+          name: kilo-auto/free (kilo)
+          contextWindow: 256000
+          input:
+            - text
+        - id: kilo/liquid-lfm-2.5-2.6b:free
+          name: liquid/lfm-2.5-2.6b:free (kilo)
+          contextWindow: 128000
+          input:
+            - text
+        - id: kilo/meta-muse-glimmer-30b
+          name: meta/muse-glimmer-30b (kilo)
+          contextWindow: 131072
+          input:
+            - text
+            - image
+        - id: kilo/meta-muse-spark-1.2
+          name: meta/muse-spark-1.2 (kilo)
+          contextWindow: 1048576
+          input:
+            - text
+            - image
+        - id: kilo/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning:free
+          name: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free (kilo)
+          contextWindow: 256000
+          input:
+            - text
+            - image
+        - id: kilo/nvidia-nemotron-3-super-120b-a12b:free
+          name: nvidia/nemotron-3-super-120b-a12b:free (kilo)
+          contextWindow: 262144
+          input:
+            - text
+        - id: kilo/nvidia-nemotron-3-ultra-550b-a55b:free
+          name: nvidia/nemotron-3-ultra-550b-a55b:free (kilo)
+          contextWindow: 1000000
+          input:
+            - text
+        - id: kilo/nvidia-nemotron-3.5-content-safety:free
+          name: nvidia/nemotron-3.5-content-safety:free (kilo)
+          contextWindow: 128000
+          input:
+            - text
+            - image
+        - id: kilo/nvidia-nemotron-3.5-lightning
+          name: nvidia/nemotron-3.5-lightning (kilo)
+          contextWindow: 1000000
+          input:
+            - text
+        - id: kilo/nvidia-nemotron-3.5-lightning:free
+          name: nvidia/nemotron-3.5-lightning:free (kilo)
+          contextWindow: 1000000
+          input:
+            - text
+        - id: kilo/openai-gpt-5.6-sol-discounted
+          name: openai/gpt-5.6-sol-discounted (kilo)
+          contextWindow: 1050000
+          input:
+            - text
+            - image
+        - id: kilo/openrouter-free
+          name: openrouter/free (kilo)
+          contextWindow: 200000
+          input:
+            - text
+            - image
+        - id: kilo/poolside-laguna-s-2.1:free
+          name: poolside/laguna-s-2.1:free (kilo)
+          contextWindow: 262144
+          input:
+            - text
+        - id: kilo/poolside-laguna-xs-2.1:free
+          name: poolside/laguna-xs-2.1:free (kilo)
+          contextWindow: 262144
+          input:
+            - text
+        - id: kilo/qwen-qwen3.8-2.4t-a95b
+          name: qwen/qwen3.8-2.4t-a95b (kilo)
+          contextWindow: 1048576
+          input:
+            - text
+        - id: kilo/qwen-qwen3.8-27b
+          name: qwen/qwen3.8-27b (kilo)
+          contextWindow: 1000000
+          input:
+            - text
+            - image
+        - id: kilo/sakana-fugu-ultra
+          name: sakana/fugu-ultra (kilo)
+          contextWindow: 1000000
+          input:
+            - text
+            - image
+        - id: kilo/sakana-sakana-namazu
+          name: sakana/sakana-namazu (kilo)
+          contextWindow: 262144
+          input:
+            - text
+            - image
+        - id: kilo/stepfun-step-3.7-flash:free
+          name: stepfun/step-3.7-flash:free (kilo)
+          contextWindow: 262144
+          input:
+            - text
+            - image
+        - id: kilo/tencent-hy3:free
+          name: tencent/hy3:free (kilo)
+          contextWindow: 262144
+          input:
+            - text
+        - id: kilo/upstage-solar-pro4
+          name: upstage/solar-pro4 (kilo)
+          contextWindow: 524288
+          input:
+            - text
+        - id: kilo/x-ai-grok-4.6
+          name: x-ai/grok-4.6 (kilo)
+          contextWindow: 500000
+          input:
+            - text
+            - image
+        - id: kilo/z-ai-glm-5.3
+          name: z-ai/glm-5.3 (kilo)
+          contextWindow: 1048576
+          input:
+            - text
+        - id: kilo/~z-ai-glm-latest
+          name: ~z-ai/glm-latest (kilo)
+          contextWindow: 1048576
+          input:
+            - text
+        - id: mimo-free/mimo-auto
+          name: mimo-auto (mimo-free)
+          input:
+            - text
+          reasoningEfforts:
+            low: low
+            medium: medium
+            high: high
+        - id: nvidia/nvidia-deepseek-ai-deepseek-v4-pro
+          name: nvidia/deepseek-ai/deepseek-v4-pro (nvidia)
+          contextWindow: 128000
+          input:
+            - text
+        - id: nvidia/nvidia-meta-llama-3.1-70b-instruct
+          name: nvidia/meta/llama-3.1-70b-instruct (nvidia)
+          contextWindow: 131072
+          input:
+            - text
+        - id: nvidia/nvidia-meta-llama-3.1-8b-instruct
+          name: nvidia/meta/llama-3.1-8b-instruct (nvidia)
+          contextWindow: 131072
+          input:
+            - text
+        - id: nvidia/nvidia-meta-llama-3.2-11b-vision-instruct
+          name: nvidia/meta/llama-3.2-11b-vision-instruct (nvidia)
+          contextWindow: 131072
+          input:
+            - text
+        - id: nvidia/nvidia-meta-llama-3.2-3b-instruct
+          name: nvidia/meta/llama-3.2-3b-instruct (nvidia)
+          contextWindow: 131072
+          input:
+            - text
+        - id: nvidia/nvidia-meta-llama-3.2-90b-vision-instruct
+          name: nvidia/meta/llama-3.2-90b-vision-instruct (nvidia)
+          contextWindow: 131072
+          input:
+            - text
+        - id: nvidia/nvidia-meta-llama-3.3-70b-instruct
+          name: nvidia/meta/llama-3.3-70b-instruct (nvidia)
+          contextWindow: 131072
+          input:
+            - text
+        - id: nvidia/nvidia-minimaxai-minimax-m3
+          name: nvidia/minimaxai/minimax-m3 (nvidia)
+          contextWindow: 128000
+          input:
+            - text
+        - id: nvidia/nvidia-mistralai-mistral-medium-3.5-128b
+          name: nvidia/mistralai/mistral-medium-3.5-128b (nvidia)
+          contextWindow: 128000
+          input:
+            - text
+        - id: nvidia/nvidia-mistralai-mistral-nemotron
+          name: nvidia/mistralai/mistral-nemotron (nvidia)
+          contextWindow: 128000
+          input:
+            - text
+        - id: nvidia/nvidia-nemotron-3-nano-30b-a3b
+          name: nvidia/nemotron-3-nano-30b-a3b (nvidia)
+          contextWindow: 128000
+          input:
+            - text
+            - image
+        - id: nvidia/nvidia-nemotron-3-nano-omni-30b-a3b-reasoning
+          name: nvidia/nemotron-3-nano-omni-30b-a3b-reasoning (nvidia)
+          contextWindow: 128000
+          input:
+            - text
+            - image
+        - id: nvidia/nvidia-nemotron-3-super-120b-a55b
+          name: nvidia/nemotron-3-super-120b-a55b (nvidia)
+          contextWindow: 256000
+          input:
+            - text
+        - id: nvidia/nvidia-nemotron-3-super-49b-v1.5
+          name: nvidia/nemotron-3-super-49b-v1.5 (nvidia)
+          contextWindow: 128000
+          input:
+            - text
+        - id: nvidia/nvidia-nemotron-3-ultra-550b-a55b
+          name: nvidia/nemotron-3-ultra-550b-a55b (nvidia)
+          contextWindow: 256000
+          input:
+            - text
+            - image
+        - id: nvidia/nvidia-nemotron-4-340b-instruct
+          name: nvidia/nemotron-4-340b-instruct (nvidia)
+          contextWindow: 200000
+          input:
+            - text
+        - id: nvidia/nvidia-nemotron-mini-4b-instruct
+          name: nvidia/nemotron-mini-4b-instruct (nvidia)
+          contextWindow: 128000
+          input:
+            - text
+            - image
+        - id: nvidia/nvidia-nemotron-nano-12b-v2-vl
+          name: nvidia/nemotron-nano-12b-v2-vl (nvidia)
+          contextWindow: 128000
+          input:
+            - text
+            - image
+        - id: nvidia/nvidia-nvidia-nemotron-nano-9b-v2
+          name: nvidia/nvidia-nemotron-nano-9b-v2 (nvidia)
+          contextWindow: 128000
+          input:
+            - text
+            - image
+        - id: nvidia/nvidia-openai-gpt-oss-20b
+          name: nvidia/openai/gpt-oss-20b (nvidia)
+          contextWindow: 128000
+          input:
+            - text
+        - id: nvidia/nvidia-poolside-laguna-xs-2.1
+          name: nvidia/poolside/laguna-xs-2.1 (nvidia)
+          contextWindow: 128000
+          input:
+            - text
+        - id: nvidia/nvidia-stepfun-ai-step-3.7-flash
+          name: nvidia/stepfun-ai/step-3.7-flash (nvidia)
+          contextWindow: 128000
+          input:
+            - text
+        - id: nvidia/nvidia-thinkingmachines-inkling
+          name: nvidia/thinkingmachines/inkling (nvidia)
+          contextWindow: 128000
+          input:
+            - text
+        - id: nvidia/nvidia-z-ai-glm-5.2
+          name: nvidia/z-ai/glm-5.2 (nvidia)
+          contextWindow: 128000
+          input:
+            - text
+        - id: opencode-free/big-pickle
+          name: big-pickle (opencode-free)
+          contextWindow: 128000
+          input:
+            - text
+        - id: opencode-free/deepseek-v4-flash-free
+          name: deepseek-v4-flash-free (opencode-free)
+          contextWindow: 128000
+          input:
+            - text
+            - image
+          reasoningEfforts:
+            high: high
+            xhigh: xhigh
+            max: max
+        - id: opencode-free/laguna-s-2.1-free
+          name: laguna-s-2.1-free (opencode-free)
+          contextWindow: 128000
+          input:
+            - text
+        - id: opencode-free/ling-3.0-flash-free
+          name: ling-3.0-flash-free (opencode-free)
+          contextWindow: 128000
+          input:
+            - text
+        - id: opencode-free/mimo-v2.5-free
+          name: mimo-v2.5-free (opencode-free)
+          contextWindow: 128000
+          input:
+            - text
+        - id: opencode-free/nemotron-3-ultra-free
+          name: nemotron-3-ultra-free (opencode-free)
+          contextWindow: 256000
+          input:
+            - text
+        - id: opencode-free/north-mini-code-free
+          name: north-mini-code-free (opencode-free)
+          contextWindow: 128000
+          input:
+            - text
+        - id: poolside/poolside-laguna-s-2.1
+          name: poolside/laguna-s-2.1 (poolside)
+          contextWindow: 262144
+          input:
+            - text
+        - id: poolside/poolside-laguna-xs-2.1
+          name: poolside/laguna-xs-2.1 (poolside)
+          contextWindow: 262144
+          input:
+            - text
+        - id: pro
+          name: pro (combo)
+          contextWindow: 128000
+          input:
+            - text
+          reasoningEfforts:
+            low: low
+            medium: medium
+            high: high
+            xhigh: xhigh
+        - id: combo/ow
+          name: ow
+          input:
+            - text
+            - image
+agent-default-model:
+  provider: opencodex
+  model: combo/ow
+pet:
+  visible: false
+  size: 160
+  right: 1862
+  bottom: 0
+  petId: whale-girl
+  enabled: false
+dsh-better-sidebar:
+  openByDefault: true
 vision-router:
   onboardingSeen: true
   providers:
-    - provider: ninerouter
-      model: ow
+    - provider: opencodex
+      model: google/gemini-3.6-flash
       fallbacks:
-        - vision-flash
-        - vision-pro
-        - gemini/gemini-3.7-flash
-        - ag/claude-sonnet-4-6
-    - provider: ninerouter
-      model: vision-flash
-      fallbacks: []
-    - provider: ninerouter
-      model: vision-pro
-      fallbacks: []
+        - provider: opencodex
+          model: google/gemini-3.5-flash
+vision-toolkit:
+  enabled: true
+  transparentRouting: true
+  defaultProvider: opencodex
+  defaultModel: google/gemini-3.6-flash
+web-search-deepseek:
+  baseURL: http://localhost:20128/v1
+ui-theme:
+  preference: dark
+llm-deepseek:
+  models: []
+permission:
+  defaultPreset: danger-full-access

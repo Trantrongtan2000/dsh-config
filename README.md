@@ -1,67 +1,103 @@
-# DeepSeek Harness (DSH) — Master Configuration & Profile Setup
+# DeepSeek Harness (DSH) — Windows Optimized Configuration & Context Engine
 
-This repository contains the complete configuration setup for **DeepSeek Harness (DSH)**, tailored for high-performance agentic coding, hybrid routing, multi-tier vision capabilities, and local GPU acceleration (Ollama Ornith 1.5 9B / ROCm).
+[![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-v0.1.1--rc.2-blue.svg)](https://github.com/deepseek-ai/deepseek-harness)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2011%20(x64)-0078D6.svg)](https://microsoft.com/windows)
+[![Token Optimization](https://img.shields.io/badge/Token%20Savings-~85%25%20per%20turn-success.svg)](#token-optimization-architecture)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+The production-ready, highly-optimized configuration repository for **DeepSeek Harness (DSH)** on Windows 11. Specifically engineered to eliminate prompt bloat, enable high-precision visual reasoning, integrate persistent local memory, and streamline agentic coding workflows.
 
 ---
 
-## 📂 Repository Structure
+## 🌟 Key Optimizations & Features
 
-```text
+### 1. ⚡ Two-Stage Just-In-Time (JIT) Skill Catalog
+- **Problem**: Default DSH scans 60+ skills with 500-char descriptions, wasting **~8,500 tokens on every single turn**.
+- **Solution**: Condenses 67 skill descriptions to crisp, trigger-oriented **≤100 character strings**.
+- **Result**: Baseline context catalog shrinks by **~85% (from 8.5k down to ~1.2k tokens)** while retaining **100% autonomous model skill discovery**.
+
+### 2. 👁️ Transparent Multi-Tier Vision (`@anionex/dsh-vision-toolkit`)
+- **Direct Image Pasting**: Text-only models (`combo/ow`, DeepSeek V3/R1) automatically route visual inputs through **Google Gemini 3.6/3.7 Flash** without breaking chat state.
+- **6 Visual Meta-Tools**: `vision_describe`, `vision_ground` (bounding-box coordinates), `vision_ocr` (long-screenshot OCR), `vision_crop`, `restore_ui` (image-to-React/Tailwind), `restore_structure` (sketch-to-Mermaid).
+
+### 3. 📊 Context Telemetry & Diagnostics (`dsh-context`)
+- **Visual Context Dashboard**: Real-time 6-color stacked token bar breakdown (`System`, `Tools`, `User`, `Injected Context`, `Assistant`, `Tool Results`).
+- **In-Chat Command**: Type `/context` anytime to inspect per-step token evolution, prunes, and compaction events.
+
+### 4. 🧠 SQLite Local Memory (`dsh-local-memory`)
+- Persistent, vector-searchable long-term memory across sessions.
+- On-demand recall: answers *"What were the architectural decisions for this project?"* without bloating static system prompts.
+
+### 5. 🪟 Windows 11 Native Enhancements
+- **In-Browser Directory Picker**: Replaced background OS `IFileOpenDialog` hangs with interactive in-app browsing modal.
+- **Sandbox Escalation Patch**: Auto-approves redundant permissions under `danger-full-access` mode.
+- **Empty Stream Fallback**: Gracefully parses thinking token blocks in `combo/ow`.
+
+---
+
+## 📁 Repository Structure
+
+```
 dsh-config/
-├── settings.yaml              # Master settings: Providers (9Router, OpenCodex, Ollama), Models, Vision Router
-├── mcp.json                   # MCP servers integration (context-mode, llm-checker, context7)
+├── settings.yaml              # Master settings: Upstream OpenCodex, 9Router, Vision Routing, Danger Presets
+├── mcp.json                   # MCP integration: context-mode, llm-checker, context7
 ├── .env.example               # Environment variable templates
-└── profiles/
-    └── web/
-        ├── package.json       # Plugin dependencies & active bundle manifest
-        ├── cordis.patch.yml   # Profile-level runtime patch overrides
-        └── pnpm-workspace.yaml# Workspace monorepo settings
+├── profiles/
+│   └── web/
+│       ├── package.json       # Web Profile plugins: dsh-context, dsh-vision-toolkit, dsh-local-memory
+│       └── cordis.patch.yml   # Runtime overrides
+└── scripts/
+    ├── setup-windows.ps1      # 1-Click Automated Setup for Windows
+    └── sanitize-skills.mjs    # Batch Skill Catalog Optimizer (≤100 chars)
 ```
 
 ---
 
-## ⚡ Key Integrations Configured
+## 🚀 Quick Start (1-Click Windows Setup)
 
-1. **Smart Model Providers**:
-   - **9Router (`http://localhost:20128/v1`)**: Fast-routing, RTK token compression, and fallback across 40+ cloud providers.
-   - **OpenCodex (`http://127.0.0.1:10100/v1`)**: Universal Codex proxy with ChatGPT account pool management.
-   - **Ollama Local GPU (`http://127.0.0.1:11434/v1`)**: High-throughput local inference (`ornith-1.5:64k`, `deepseek-r1:32k`, `qwen2.5-coder:32k`).
+### Step 1: Clone into `~/.dsh`
+```powershell
+git clone https://github.com/Trantrongtan2000/dsh-config.git "$HOME\.dsh"
+```
 
-2. **Active Plugin Suite**:
-   - `dsh-find-plugin`: In-app plugin marketplace and settings configuration.
-   - `dsh-vision-router`: Multi-tier vision pipeline (`vision_describe`, `vision_ground`, `vision_crop`, `vision_pixel_diff`).
-   - `dsh-pdf-vision`: Multi-page document scanner and inspector.
-   - `dsh-file-upload`: Seamless document ingestion with Microsoft MarkItDown CLI.
-   - `dsh-cost-meter` & `dsh-effort-slider`: Dynamic token accounting and reasoning effort control.
-   - `dsh-tri-layer`: Tri-layer hybrid coding architecture (6 Meta-Tools, ScopeDiffGate, Headroom CCR).
+### Step 2: Run Automated Optimization Script
+```powershell
+cd "$HOME\.dsh\scripts"
+powershell -ExecutionPolicy Bypass -File .\setup-windows.ps1
+```
 
-3. **Active MCP Servers**:
-   - `context-mode`: Token-efficient dynamic context indexing & search.
-   - `llm-checker`: Automated code assertion and model verification.
-   - `context7`: Up-to-date documentation provider.
+### Step 3: Launch DeepSeek Harness Web Server
+```powershell
+# From deepseek-harness workspace:
+pnpm --filter @deepseek-ai/dsh exec node lib/bin.js web
+
+# Or if dsh CLI is in PATH:
+dsh web
+```
+
+Open your browser at: **`http://localhost:3080`**.
 
 ---
 
-## 🚀 Quick Restore / Setup on a New Machine
+## 🧩 Model Routing Map
 
-### 1. Clone this repository
-```bash
-git clone https://github.com/Trantrongtan2000/dsh-config.git ~/.dsh
-```
-
-### 2. Install dependencies for the Web profile
-```bash
-cd ~/.dsh/profiles/web
-pnpm install
-```
-
-### 3. Launch DeepSeek Harness Web Server
-```bash
-pnpm dlx @deepseek-ai/dsh web
-```
-Access the web dashboard at: `http://127.0.0.1:3080`.
+| Provider | Endpoint | Models Supported | Capabilities |
+| :--- | :--- | :--- | :--- |
+| **OpenCodex** | `http://127.0.0.1:10100/v1` | `combo/ow`, `cf`, `coder`, `pro`, `free`, `fast` | Primary reasoning, Agentic code editing, Multimodal |
+| **Vision Router** | `http://127.0.0.1:10100/v1` | `google/gemini-3.6-flash`, `google/gemini-3.5-flash` | High-speed, low-cost OCR & visual evidence extraction |
+| **9Router** | `http://localhost:20128/v1` | `deepnek`, `ow` | RTK compressed fast routing |
 
 ---
 
-## 📄 License
-MIT License.
+## 🛠️ Context Diagnostics & Telemetry
+
+Open any session on `http://localhost:3080` and run `/context` to inspect:
+- **Baseline Skill Catalog**: ~1.1k – 1.4k tokens (vs 8.5k unoptimized).
+- **Tool Result Pruner**: Automatically truncates terminal outputs exceeding 8 KB (retaining 40 head lines + 120 tail lines).
+- **Compaction**: Triggers semantic history summarization at 65% context capacity.
+
+---
+
+## 📜 License
+
+MIT License © 2026 [Trantrongtan2000](https://github.com/Trantrongtan2000).
